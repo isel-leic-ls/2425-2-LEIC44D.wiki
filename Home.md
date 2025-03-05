@@ -1,1 +1,3 @@
-Welcome to the 2425-2-LEIC44D wiki!
+Bem-vindos à Wiki da turma LEIC44D.
+
+
