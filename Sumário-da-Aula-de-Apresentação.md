@@ -5,10 +5,9 @@ Sumário:
 - Apresentação da Equipa
 - Funcionamento e Objetivos da Disciplina
 	- GitHub Wiki e Calendário
-	- Criação de Grupos
+	- Criação dos Grupos
 	- Slack e Moodle
 	- Fases do Projeto
-	- Criação de Grupos
 	- Horários de Apoio a dúvidas (extra aulas)
 - Ambiente de Trabalho
 	- Intellij, JDK 21+, Git e GitHub, Gradle, Kotlin, JUnit, JDBC e PostgreSQL  
