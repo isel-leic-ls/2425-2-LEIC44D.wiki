@@ -1,6 +1,3 @@
-# Final evaluation calendar ("discussões")
-
-
 ## Saturday, 2024/06/28 - Presencial - Laboratório da aula
 
 * 09:00-10:00 - Grupo 1 - LEIC44D
