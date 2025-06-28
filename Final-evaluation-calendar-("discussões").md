@@ -1,21 +1,22 @@
-## Saturday, 2024/06/28 - Presencial - Laboratório da aula
+## Monday, 2024/06/30 - Presential - Lab
+* 17:00-18:00 - Group 01 - confirmed
+* 18:00-19:00 - Group 04 - confirmed
 
-* 09:00-10:00 - free
-* 10:00-11:00 - Grupo 2
-* 11:00-12:00 - Grupo 3
-* 12:00-13:00 - Grupo 4
+## Saturday, 2024/07/05 - Presential - Lab
 
-## Saturday, 2024/07/05 - Presencial - Laboratório da aula
+* 11:00-12:00 - Group 12 - confirmed
 
-* 09:00-10:00 - Grupo 1 - proposed
-* 10:00-11:00 - Grupo 10
-* 11:00-12:00 - Grupo 12 - confirmed
+## Wednesday, 2024/07/09 - Presential - Lab
 
-## Wednesday, 2024/07/09
+* 17:00-18:00 - Group 05 - confirmed
+* 18:00-19:00 - Group 02 - confirmed
+* 19:00-20:00 - Group 03 - confirmed
 
-* 17:00-18:00 - Grupo 5 - proposed
+## xxxxx, 2024/07/3 or 4 - Presential - Lab
 
-It's also possible to schedule evaluations at the end of the day (17:00-18:00 and 18:00-19:00) during the week - talk with the professor Rodolfo Morgado or Ana Rebelo.
+* ??? Group 10
+
+It's also possible to schedule evaluations at the end of the day (17:00-18:00 / 18:00-19:00) during the week - talk with the professor Rodolfo Morgado or Ana Rebelo.
 
 If the schedule is not convenient for the group, please talk with the professors.
 
