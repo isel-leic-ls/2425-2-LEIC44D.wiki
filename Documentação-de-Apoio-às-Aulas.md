@@ -4,4 +4,4 @@
 * [2 - Fase 0 (8/3/2025)](https://github.com/isel-leic-ls/2425-2-LEIC44D/blob/main/Material%20de%20Apoio/02%20-%20Fase%200.pptx)
 * ...
 
-Every PPT can be found at [Material de Apoio](https://github.com/isel-leic-ls/2425-2-LEIC44D/blob/main/Material%20de%20Apoio/)
+Check [Material de Apoio](https://github.com/isel-leic-ls/2425-2-LEIC44D/blob/main/Material%20de%20Apoio/)
