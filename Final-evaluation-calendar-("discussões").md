@@ -12,9 +12,9 @@
 * 18:00-19:00 - Group 02 - confirmed
 * 19:00-20:00 - Group 03 - confirmed
 
-## xxxxx, 2024/07/3 or 4 - Presential - Lab
+## Thursday, 2024/07/3 - Presential - Lab
 
-* ??? Group 10
+* 17:00 or 18:00 - Group 10 - to be confirmed
 
 It's also possible to schedule evaluations at the end of the day (17:00-18:00 / 18:00-19:00) during the week - talk with the professor Rodolfo Morgado or Ana Rebelo.
 
