@@ -4,11 +4,11 @@
 
 ## Thursday, 2024/07/3 - Presential - Lab
 
-* 18:00 - Group 10 - confirmed
+* 18:00 - Group 10 - done
 
 ## Saturday, 2024/07/05 - Presential - Lab
 
-* 11:00-12:00 - Group 12 - confirmed
+* 11:00-12:00 - Group 12 - done
 
 ## Wednesday, 2024/07/09 - Presential - Lab
 
